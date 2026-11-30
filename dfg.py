@@ -1,0 +1,1 @@
+python -c "from PIL import Image; im = Image.open(r'data/10/11_1.heic'); print(im.size, im.format)"

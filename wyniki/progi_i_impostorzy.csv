@@ -1,0 +1,7 @@
+Model,Threshold,Impostors,False_Matches,Min_Impostor_Dist
+ArcFace,0.68,0,0,
+Facenet512,0.3,0,0,
+VGG-Face,0.68,0,0,
+SFace,0.593,0,0,
+GhostFaceNet,0.65,0,0,
+Buffalo_L,0.55,0,0,

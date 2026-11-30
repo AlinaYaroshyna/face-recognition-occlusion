@@ -1,0 +1,10 @@
+Condition,Detector,Status,Confidence,BBox,IoU,Time_ms,Error
+okulary,retinaface,DETECTED,1.0,"[173, 297, 537, 761]",,2059.0,
+okulary,mtcnn,DETECTED,1.0,"[180, 293, 532, 748]",,396.8,
+okulary,yolov8n,DETECTED,0.85,"[177, 251, 530, 742]",,106.0,
+okulary,yolov11n,DETECTED,0.89,"[178, 251, 525, 745]",,193.6,
+okulary,yunet,DETECTED,0.93,"[192, 278, 526, 748]",,56.4,
+okulary,centerface,DETECTED,0.87,"[197, 296, 525, 714]",,610.5,
+okulary,ssd,DETECTED,1.0,"[184, 247, 520, 742]",,193.6,
+okulary,opencv,DETECTED,0.94,"[86, 276, 629, 819]",,557.1,
+okulary,scrfd,DETECTED,0.8628,"[182, 255, 528, 743]",,96.5,

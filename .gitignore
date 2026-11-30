@@ -1,0 +1,34 @@
+# --- Personal / biometric data: NEVER publish ---
+# Own 1:N dataset (photos of real people)
+data/
+dane/wlasne/
+*.heic
+*.HEIC
+# Single test photos used by main.py
+base_front.jpg
+base_side.jpg
+test.jpg
+detector_boxes_comparison.jpg
+# Face embeddings computed from the own dataset (biometric data)
+wyniki_1n/wektory.pkl
+*.pkl
+
+# --- Large public data and model weights (downloaded by the scripts) ---
+dane/lfw/
+dane/lfw.tgz
+*.pt
+*.onnx
+wyniki_pary/cache/
+
+# --- Thesis text (kept out of the code repo) ---
+*.tex
+*.bib
+
+# --- Python / IDE ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
